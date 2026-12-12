@@ -1,6 +1,6 @@
 #!/bin/bash
 # -*- mode: sh -*-
-# © Copyright IBM Corporation 2018
+# Â© Copyright IBM Corporation 2018
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -37,6 +37,6 @@ keytool -importkeystore -srckeystore ${PKCS} \
         -srcstoretype PKCS12 \
         -destkeystore client-trust.jks \
         -deststoretype JKS \
-	-srcstorepass ${PASSWORD} 
-	-deststorepass ${PASSWORD}
+	-srcstorepass ${PASSWORD} \
+	-deststorepass ${PASSWORD} \
 	-noprompt

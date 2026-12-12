@@ -1,0 +1,15 @@
+# Scripts and templates are run on Linux/macOS; keep LF endings
+*.sh text eol=lf
+*_template text eol=lf
+*.template text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.ini text eol=lf
+
+# Binary key databases and keystores
+*.kdb binary
+*.rdb binary
+*.sth binary
+*.crl binary
+*.jks binary
+*.p12 binary
